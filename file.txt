@@ -1,5 +1,0 @@
-commit 87c4f3f79fc44eb2add4776a6c35198bc997a4ea
-Author: Eka Abbie Dharma <2313020121@mhs.univ.ac.id>
-Date:   Mon Mar 23 15:50:36 2026 +0700
-
-    Catatan: Menentukan peran dalam tim
